@@ -71,11 +71,17 @@ public class Main {
 
 
         }
-        Manager man=new Manager(2);
+        Manager man=new Manager();
         man.addProduct(new Electronics("phone",1800,101));
         man.addProduct(new Clothing("jersey",2000,102));
         man.addProduct(new Electronics("Biscuit",300,104));
         //man.addProduct(new Grocery("Noodles",250,105));
+        Product found=man.findProductById(102);
+        if (found != null) {
+            found.display();
+        }else{
+            System.out.println("product not found");
+        }
 
 
         System.out.println("--------cart contents-----------------");
